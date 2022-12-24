@@ -2,7 +2,9 @@
 Describes the weather forecast for one day.
 
 
+_Sample JSON response_
 
+![](https://github.com/ariaskevin/API-Docs/blob/main/screenshot%20API.png)
 
 | Element | Description | Type | Notes |
 | --- | --- | --- | --- |
