@@ -9,5 +9,3 @@ Describes the weather forecast for one day.
 | **minTemp** | The minimum temperature for the date | number | In degrees Celsius. |
 | **windSpeed** | The wind speed | number | In kilometers per hour. |
 | **danger** | The possibility of dangerous event due to the weather | boolean | True if the weather conditions are dangerous; otherwise, false. |
-
-## 
