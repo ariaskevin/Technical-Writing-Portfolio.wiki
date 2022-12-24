@@ -1,6 +1,9 @@
 # One day's forecast
 Describes the weather forecast for one day.
 
+
+
+
 | Element | Description | Type | Notes |
 | --- | --- | --- | --- |
 | **date** | The date of the forecast | string | Format is YYYY-MM-DD. |
