@@ -22,6 +22,8 @@ To add a song to a playlist on your YouTube Music app:
 2. Tap **Add to playlist**.
 3. Select an already existing playlist or create a new one.
 
+![](https://github.com/ariaskevin/Technical-Writing-Portfolio/blob/4841e5b5fac043640b0005acade62417b45ba86b/scs2.jpg)
+
 ### How to edit a playlist
 To edit an existing playlist on your YouTube Music app:
 1. Go to **Library**.
@@ -29,6 +31,8 @@ To edit an existing playlist on your YouTube Music app:
    * To add a song, scroll down to the bottom of the list and tap **Add a song**.
    * To remove a song, swipe left on the song and tap **Remove**.
    * To change the title of your playlist, add or edit a description, change the privacy settings, or reorder the song list, tap the **Pencil** icon.
+
+
 ### How to delete a playlist
 To delete an existing playlist on your YouTube Music app:
 1. Go to **Library**.
