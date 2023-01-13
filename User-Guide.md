@@ -39,3 +39,5 @@ To delete an existing playlist on your YouTube Music app:
 1. Go to **Library**.
 2. Locate the playlist you would like to delete.
 3. Tap **More > Delete playlist**.
+
+![](https://github.com/ariaskevin/Technical-Writing-Portfolio/blob/4841e5b5fac043640b0005acade62417b45ba86b/scs3.jpg)
