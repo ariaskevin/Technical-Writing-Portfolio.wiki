@@ -32,6 +32,7 @@ To edit an existing playlist on your YouTube Music app:
    * To remove a song, swipe left on the song and tap **Remove**.
    * To change the title of your playlist, add or edit a description, change the privacy settings, or reorder the song list, tap the **Pencil** icon.
 
+![](https://github.com/ariaskevin/Technical-Writing-Portfolio/blob/4841e5b5fac043640b0005acade62417b45ba86b/scs4.jpg)
 
 ### How to delete a playlist
 To delete an existing playlist on your YouTube Music app:
