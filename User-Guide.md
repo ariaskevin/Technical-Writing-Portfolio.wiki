@@ -14,6 +14,7 @@ On your Android device:
    * Unlisted
    * Private
 6. Tap **Create**.
+
 ### How to add a song to a playlist
 xyz
 ### How to edit a playlist
