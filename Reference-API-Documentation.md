@@ -15,5 +15,3 @@ The sound file.
 **Note:** The sound file must be five minutes or shorter.
 
 ## Sample Request
-POST https://api.sounddate.com/profile/sound
-
