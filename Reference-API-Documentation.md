@@ -9,8 +9,8 @@ POST https://api.sounddate.com/profile/sound
 | Header Name | Description | Required | Values |
 | --- | --- | --- | --- |
 | **Bearer** | Access token | Required | See Authorization section |
-| Content Type | The format of the sound file to upload | Optional | audio/mpeg or audio/x-wav. Default is audio/mpeg. |
-| Accept | The format of the returned data | Optional | application/xml or application/JSON. Default is application/JSON. |
+| Content Type | The format of the sound file to upload | Optional | audio/MPEG or audio/x-wav. The default is audio/MPEG. |
+| Accept | The format of the returned data | Optional | application/XML or application/JSON. The default is application/JSON. |
 
 ## POST or PUT Body
 The sound file.  
@@ -31,7 +31,7 @@ Accept: application/JSON
 | --- | --- | --- | --- |
 | **ID** | The ID of the new sound file | integer | - |
 | **length** | The length of the sound file | float | Length in seconds. |
-## Sample Reponse
+## Sample Response
 ```
 {
 "id": 3543,
@@ -50,7 +50,7 @@ where ```{user id}``` is the ID of the user whose profile contains the sound fil
 | --- | --- | --- | --- | --- |
 | **sortOrder** | The order to return the sound file information | string | optional | Accepted values: mostRecent, earliest, shortest, longest. Default is **mostRecent** |
 
-Note:  
+Notes:  
 * **mostRecent** returns the most recent sound files to the earliest.
 * **earlies** returns the earlies sound files to the most recent.
 * **shortest** returns the shortest sound files to the longest.
