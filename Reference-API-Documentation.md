@@ -61,3 +61,46 @@ Notes:
 | --- | --- | --- | --- |
 | **Bearer** | Access token | Required | See Authorization section |
 | **Accept** | The format of the returned data | Optional | application/XML or application/JSON. Default is application/JSON |
+
+## Sample Request
+```
+GET
+https://api.sounddate.com/user/345354/profile/sound?sortOrder=shortest
+
+Bearer: {access token}
+Accept: application/JSON
+```
+
+## Response
+| Element | Description | Type | Notes |
+| --- | --- | --- | --- |
+| **soundFiles** | List of sound file information | Array | - |
+|   id | The ID of the sound file | integer | - |
+|   url | The URL of the sound file | string | - |
+|   length | The length of the sound file | float | The length in seconds. |
+
+## Sample Response
+```
+{
+"soundFiles": [
+{
+"id": 23456,
+"url": "https://api.sounddate.com/profile/sound/23456.mp3",
+"length": 11.2
+},
+{
+"id": 24559,
+"url": "https://api.sounddate.com/profile/sound/24559.mp3",
+"length": 19.8
+}
+]
+}
+```
+
+# Status Codes and Errors
+The following table lists the returned HTTP status codes.
+| Code | Description | Notes |
+| --- | --- | --- |
+| **200** | OK | Sound file was successfully added. |
+| **401** | Unauthorized | Access token is invalid |
+| **413** | Request Entity Too Large | Uploaded sound file is longer than five minutes. |
