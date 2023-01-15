@@ -26,3 +26,15 @@ Accept: application/JSON
 
 {sound file}
 ```
+## Response
+| Element | Description | Type | Notes |
+| --- | --- | --- | --- |
+| **ID** | The ID of the new sound file | integer | - |
+| **length** | The length of the sound file | float | Length in seconds. |
+## Sample Reponse
+```
+{
+"id": 3543,
+"length": 19.8
+}
+```
