@@ -97,7 +97,7 @@ Accept: application/JSON
 }
 ```
 
-# Status Codes and Errors
+# Status codes and errors
 The following table lists the returned HTTP status codes.
 | Code | Description | Notes |
 | --- | --- | --- |
