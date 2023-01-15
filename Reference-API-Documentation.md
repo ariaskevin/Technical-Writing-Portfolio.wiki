@@ -38,3 +38,26 @@ Accept: application/JSON
 "length": 19.8
 }
 ```
+# Retrieve a list of sound files
+Retrieves a list of profile sound file URLs and their lengths for the specified user.
+## URL
+```
+GET https://api.sounddate.com/user/{user id}/profile/sound
+```
+where ```{user id}``` is the ID of the user whose profile contains the sound files.
+## Query Parameters
+| Parameter | Description | Type | Required | Notes | 
+| --- | --- | --- | --- | --- |
+| **sortOrder** | The order to return the sound file information | string | optional | Accepted values: mostRecent, earliest, shortest, longest. Default is **mostRecent** |
+
+Note:  
+* **mostRecent** returns the most recent sound files to the earliest.
+* **earlies** returns the earlies sound files to the most recent.
+* **shortest** returns the shortest sound files to the longest.
+* **longest** returns the longest sound files to the shortest.
+
+## Headers
+| Header Name | Description | Required | Values |
+| --- | --- | --- | --- |
+| **Bearer** | Access token | Required | See Authorization section |
+| **Accept** | The format of the returned data | Optional | application/XML or application/JSON. Default is application/JSON |
