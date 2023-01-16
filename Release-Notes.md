@@ -1,4 +1,4 @@
-# Creator Mode for Twitch - Release Notes
+# Mobile Creator Mode for Twitch - Release Notes
 _August 25, 2022_
 
 ## What's New?
