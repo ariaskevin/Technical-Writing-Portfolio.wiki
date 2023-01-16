@@ -2,10 +2,19 @@
 Describes the weather forecast for one day.
 
 
-_Sample JSON response_
+## Sample JSON response
 
-![](https://github.com/ariaskevin/API-Docs/blob/main/screenshot%20API.png)
-
+```
+{
+ "date": "2015-09-01",
+ "description": "sunny",
+ "maxTemp": 22,
+ "minTemp": 20,
+ "windSpeed": 12,
+ "danger": false
+}
+```
+## Headers
 | Element | Description | Type | Notes |
 | --- | --- | --- | --- |
 | **date** | The date of the forecast | string | Format is YYYY-MM-DD. |
